@@ -1,0 +1,13 @@
+Русские реплики игры записаны синтезатором Piper TTS.
+Использованы опубликованные голосовые модели:
+https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/irina/medium
+https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/dmitri/medium
+Файлы моделей не включены в игру. Речь создана из вымышленных реплик игры
+и обработана по высоте и громкости.
+В карточке модели Dmitri датасет обозначен как CC0, у Irina — как Unknown.
+Перед коммерческим распространением озвучки отдельно проверьте условия моделей.
+Реплика босса: ru_RU-ruslan-medium (Piper).
+https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/ruslan/medium
+Исходный датасет Ruslan: CC BY-NC-SA 4.0, голосовую запись используйте
+для некоммерческого прототипа; для коммерческой версии замените её на
+озвучку с отдельно подтверждёнными правами.
