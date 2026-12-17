@@ -128,7 +128,7 @@ class GameScene extends Phaser.Scene {
         this.showBanner(FLOOR_NAMES[this.floorIdx]);
         if (this.phase === 2) this.setupPhase2();
 
-        this.keys = this.input.keyboard.addKeys('W,A,S,D,R,E,F,M,X,SHIFT,CTRL,SPACE');
+        this.keys = this.input.keyboard.addKeys('W,A,S,D,R,E,F,M,X,SHIFT,SPACE');
         this.input.keyboard.on('keydown-F', this.toggleFullscreen, this);
         this.events.once('shutdown', () => {
             this.input.keyboard.off('keydown-F', this.toggleFullscreen, this);

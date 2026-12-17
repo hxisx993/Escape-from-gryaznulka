@@ -78,7 +78,7 @@ class MenuScene extends Phaser.Scene {
         cinemaButton(this,287,299,440,'Пропустить вступление',()=>{RunStats.start();this.scene.start('Game');});
         cinemaButton(this,173,349,212,'Настройки',()=>this.scene.start('Settings'));
         cinemaButton(this,400,349,212,'Полный экран  [F]',()=>this.toggleScreen());
-        this.add.text(65,389,'WASD — движение · мышь — прицел · ЛКМ — действие\nПКМ — бросок · E — взаимодействие / взять\nSHIFT — спринт · CTRL / SPACE — рывок\nF — экран · M — меню · R — заново',{fontFamily:'Arial',fontSize:'13px',color:'#c6cfd1',lineSpacing:5});
+        this.add.text(65,389,'WASD — движение · мышь — прицел · ЛКМ — действие\nПКМ — бросок · E — взаимодействие / взять\nSHIFT — спринт · SPACE — рывок\nF — экран · M — меню · R — заново',{fontFamily:'Arial',fontSize:'13px',color:'#c6cfd1',lineSpacing:5});
         this.add.text(65,490,'ENTER — начать',{fontFamily:'monospace',fontSize:'12px',color:'#a9b5b9'});
         this.add.text(942,524,'created by d0wn_k0n4en1y',{fontFamily:'monospace',fontSize:'14px',color:'#ede3d2',stroke:'#101722',strokeThickness:3}).setOrigin(1,.5).setDepth(5);
         const full=()=>this.toggleScreen();

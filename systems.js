@@ -37,7 +37,7 @@ class Mobility{
     step(keys,aim,time,delta,base=160){
         let x=(keys.D.isDown?1:0)-(keys.A.isDown?1:0),y=(keys.S.isDown?1:0)-(keys.W.isDown?1:0);
         const mag=Math.hypot(x,y);if(mag){x/=mag;y/=mag;}
-        const dash=Phaser.Input.Keyboard.JustDown(keys.CTRL)||Phaser.Input.Keyboard.JustDown(keys.SPACE);
+        const dash=Phaser.Input.Keyboard.JustDown(keys.SPACE);
         if(dash&&this.energy>=100/3&&time>=this.nextDash&&!this.dashing(time)){
             this.energy-=100/3;this.dashUntil=time+180;this.nextDash=time+520;this.lastUse=time;
             this.dx=mag?x:Math.cos(aim);this.dy=mag?y:Math.sin(aim);RunStats.add('dashes');

@@ -72,7 +72,7 @@ class BossScene extends Phaser.Scene{
         this.kickLeg=this.add.image(0,0,'px').setOrigin(0,.5).setTint(0x202c3c).setDisplaySize(27,7).setVisible(false).setDepth(11);
         this.bossFeet=[-1,1].map(()=>this.add.image(0,0,'foot').setDepth(8));
         this.playerFeet=[-1,1].map(()=>this.add.image(0,0,'foot').setDepth(8));
-        this.keys=this.input.keyboard.addKeys('W,A,S,D,SHIFT,CTRL,SPACE,R,M,F');
+        this.keys=this.input.keyboard.addKeys('W,A,S,D,SHIFT,SPACE,R,M,F');
         this.input.keyboard.on('keydown-F',this.toggleFullscreen,this);this.input.setDefaultCursor('none');
         this.input.mouse.disableContextMenu();this.aimController=new AimController(this);
         this.aim=0;this.formAim=0;this.formAttackT=0;this.lastAttack=-1e9;this.lastHit=-1e9;this.lastGhost=0;this.knockUntil=0;
@@ -86,7 +86,7 @@ class BossScene extends Phaser.Scene{
         this.hpBar=this.add.rectangle(35,35,270*this.hp/100,13,0xe45a75).setOrigin(0).setDepth(42);
         this.add.rectangle(35,56,270,9,0x344253).setOrigin(0).setDepth(41);
         this.staminaBar=this.add.rectangle(35,56,270*this.mobility.energy/100,9,0x81d8bf).setOrigin(0).setDepth(42);
-        this.add.text(35,70,'SHIFT — бег · CTRL — рывок',{fontFamily:'Arial',fontSize:'11px',color:'#b8ccd2'}).setDepth(41);
+        this.add.text(35,70,'SHIFT — бег · SPACE — рывок',{fontFamily:'Arial',fontSize:'11px',color:'#b8ccd2'}).setDepth(41);
         this.add.text(925,12,'АРИМА КИШО',{fontFamily:'Arial',fontSize:'14px',color:'#e4ebf9',fontStyle:'bold'}).setOrigin(1,0).setDepth(41);
         this.add.rectangle(655,35,270,13,0x344253).setOrigin(0).setDepth(41);
         this.bossBar=this.add.rectangle(655,35,270,13,0x89b8e4).setOrigin(0).setDepth(42);
